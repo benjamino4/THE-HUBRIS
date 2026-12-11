@@ -1,0 +1,8 @@
+{
+  "name": "THE TIDE",
+  "description": "A Telegram Mini App tactical card game featuring die-cut character crests, diagonal attribute slashes, and skill decks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

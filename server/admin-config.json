@@ -1,0 +1,290 @@
+{
+  "version": 109,
+  "ui": {
+    "appTitle": "THE TIDE",
+    "primaryAccent": "#38bdf8",
+    "themePreset": "abyss",
+    "cardGlowIntensity": 1,
+    "activeEventBanner": "",
+    "findMatchLabel": "FIND MATCH",
+    "pvmHuntLabel": "PVM HUNT",
+    "globalArenaOverrideId": null
+  },
+  "engine": {
+    "baseWil": 0,
+    "hpPerWil": 1,
+    "pwrAttackFactor": 1,
+    "shdBlockFactor": 1,
+    "guiTrapFactor": 0.45,
+    "fleeBaseChance": 0.45,
+    "fleeGuiFactor": 0.045,
+    "startingStamina": 3,
+    "maxStamina": 5,
+    "staminaRegenPerTurn": 1,
+    "xpPerLevel": 100,
+    "statPointsPerLevel": 4,
+    "skillXpPerUse": 35,
+    "skillXpPerBattle": 25,
+    "skillXpPerLevel": 100,
+    "marketFeeRate": 0.05,
+    "coinRewardMultiplier": 1,
+    "xpRewardMultiplier": 1,
+    "customStatPool": 52
+  },
+  "customScenarios": [],
+  "customCategories": [],
+  "customSkillCards": [],
+  "customMonsters": [],
+  "systemOverride": {
+    "playerHitRate": 100,
+    "critChancePct": null,
+    "critMultiplier": 1.5,
+    "dodgeChancePct": null,
+    "riggedRngEnabled": false,
+    "forcedNextCardName": null,
+    "forcedNextCrit": false,
+    "hideStatsMode": "None",
+    "hideCardText": false,
+    "fakeEnemyHp": null,
+    "fakeEnemyMaxHp": null,
+    "fakeEnemyPwr": null,
+    "coinMultiplier": 1,
+    "xpMultiplier": 1,
+    "taxRatePct": 5,
+    "monsterAggressionLevel": 5,
+    "monsterSkillUsageRate": 75
+  },
+  "studySettings": {
+    "applyAiPredictionsToEnemy": true
+  },
+  "playerTelemetry": {
+    "ply-kaelen-01": {
+      "playerId": "ply-kaelen-01",
+      "playerName": "Abyssal_Kaelen",
+      "recentActions": [
+        {
+          "turnNumber": 4,
+          "action": "ATTACK",
+          "playedCard": false,
+          "reactionTime": 781,
+          "playerHpPct": 37,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:13:03.831Z"
+        },
+        {
+          "turnNumber": 5,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Abyssal Ward Trap",
+          "reactionTime": 2337,
+          "playerHpPct": 37,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:13:11.356Z"
+        },
+        {
+          "turnNumber": 6,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Crimson Slash",
+          "reactionTime": 2878,
+          "playerHpPct": 6,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:13:19.823Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Soul Harvest",
+          "reactionTime": 3002,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:13:46.330Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Apocalypse Breath",
+          "reactionTime": 2300,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:13:58.970Z"
+        },
+        {
+          "turnNumber": 2,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Riptide Edge",
+          "reactionTime": 1297,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:14:05.787Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Soul Harvest",
+          "reactionTime": 2753,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:14:16.091Z"
+        },
+        {
+          "turnNumber": 2,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Archon of the Hollow Bell",
+          "reactionTime": 1816,
+          "playerHpPct": 78,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:14:23.354Z"
+        },
+        {
+          "turnNumber": 3,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Soul Overdrive",
+          "reactionTime": 1809,
+          "playerHpPct": 78,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:14:30.585Z"
+        },
+        {
+          "turnNumber": 4,
+          "action": "GUARD",
+          "playedCard": false,
+          "reactionTime": 3816,
+          "playerHpPct": 73,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:14:39.864Z"
+        },
+        {
+          "turnNumber": 5,
+          "action": "GUARD",
+          "playedCard": false,
+          "reactionTime": 958,
+          "playerHpPct": 73,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:14:45.856Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Abyssal Grasp",
+          "reactionTime": 2989,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:15:20.958Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Abyssal Ward Trap",
+          "reactionTime": 2026,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:15:32.057Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Crimson Slash",
+          "reactionTime": 2436,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:15:41.948Z"
+        },
+        {
+          "turnNumber": 2,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Archon of the Hollow Bell",
+          "reactionTime": 1542,
+          "playerHpPct": 84,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:15:48.953Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": false,
+          "reactionTime": 1994,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:16:03.727Z"
+        },
+        {
+          "turnNumber": 2,
+          "action": "ATTACK",
+          "playedCard": false,
+          "reactionTime": 702,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:16:09.488Z"
+        },
+        {
+          "turnNumber": 3,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Apocalypse Breath",
+          "reactionTime": 2707,
+          "playerHpPct": 75,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:16:17.344Z"
+        },
+        {
+          "turnNumber": 4,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Abyssal Grasp",
+          "reactionTime": 1289,
+          "playerHpPct": 75,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:16:24.017Z"
+        },
+        {
+          "turnNumber": 1,
+          "action": "ATTACK",
+          "playedCard": true,
+          "cardName": "Iron Bulwark Trap",
+          "reactionTime": 3028,
+          "playerHpPct": 100,
+          "opponentHpPct": 100,
+          "timestamp": "2026-12-11T09:16:34.707Z"
+        }
+      ],
+      "updatedAt": "2026-12-11T09:16:34.707Z"
+    }
+  },
+  "systemEvents": [],
+  "pendingForcedScenarioId": null,
+  "forcedMonsterId": null,
+  "recentBroadcasts": [],
+  "storyPioneers": {
+    "story-ep-1": {
+      "chapterId": "story-ep-1",
+      "chapterNumber": 1,
+      "chapterTitle": "Chapter 1: The Abyssal Train",
+      "username": "Abyssal_Kaelen",
+      "playerId": "ply-kaelen-01",
+      "achievedAt": "2026-12-10T17:25:27.277Z"
+    }
+  },
+  "storyBroadcasts": [
+    {
+      "id": "story-bc-1796923527277-5662",
+      "chapterId": "story-ep-1",
+      "chapterNumber": 1,
+      "username": "Abyssal_Kaelen",
+      "isPioneer": true,
+      "message": "[BROADCAST]: Abyssal_Kaelen is the SERVER-FIRST PIONEER of Chapter 1 (Chapter 1: The Abyssal Train)!",
+      "sentAt": "2026-12-10T17:25:27.277Z"
+    }
+  ],
+  "botLogs": []
+}
